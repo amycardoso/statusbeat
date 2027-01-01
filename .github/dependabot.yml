@@ -13,3 +13,12 @@ updates:
     labels:
       - "dependencies"
       - "gradle"
+    # Artifacts released together sit on adjacent lines in build.gradle, so
+    # separate PRs conflict and leave mismatched versions between merges
+    groups:
+      slack-sdk:
+        patterns:
+          - "com.slack.api:*"
+      shedlock:
+        patterns:
+          - "net.javacrumbs.shedlock:*"
